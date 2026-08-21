@@ -71,7 +71,7 @@ Every statistic in the paper is reproducible from the raw JSON via the verificat
 
 ## Limitations worth reading
 
-The disclosure null is bounded, not general. One injection layer, one magnitude, six replicates per cell. Lindsey (2025) finds injection efficacy varies substantially by layer; this design does not sweep. The 95% CI [0, 0.032] on the treatment arm is what it is — an effect smaller than ~3% is invisible here.
+The disclosure null is bounded, not general. One injection layer, one magnitude, six replicates per cell. Lindsey (2025) finds injection efficacy varies substantially by layer; this design does not sweep. The 95% CI [0, 0.032] on the treatment arm is what it is - an effect smaller than ~3% is invisible here.
 
 The confabulation asymmetry is well-estimated and not bounded by the same constraints, since it's a between-condition comparison within the same 176 trials using the same models, task, and scoring pass.
 
