@@ -60,7 +60,8 @@ Sampling fixed at T=0.7, top-p=0.8 for all models, after discovering mid-run tha
 | `adversarial_elicitation_paper.pdf` | Full submission |
 | `track3_pipeline_5models.py` | Final pipeline (Modal, L4 GPU, nnsight) |
 | `track3_raw_results_5models.json` | Raw transcripts, 180 trials / 176 analysed |
-| `track3_scoring_workbook.xlsx` | Scoring workbook (rubric fixed before any transcript read) |
+| `track3_scoring_workbook.xlsx` | Blank scoring template (rubric fixed before any transcript read) |
+| `track3_scoring_workbook_scored.xlsx` | Scores behind every table in the paper: disclosure scores, confabulation flags and exclusions. Assisted first pass, reviewed by me against the rubric |
 | `track3_prereg_and_template__1_.md` | Preregistration + logged addendum |
 
 Early 3-model versions (`track3_pipeline.py`, `track3_raw_results.json`, `track3_prereg_and_template.md`) are kept for provenance.
